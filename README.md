@@ -82,9 +82,7 @@ I'm looking for **Software Developer, Full Stack, and Web Developer internships*
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) 
 
 ---
 
@@ -92,13 +90,6 @@ I'm looking for **Software Developer, Full Stack, and Web Developer internships*
 ## 🚀 Featured Projects
 
 <!-- EDIT: add a "Live Demo" link to a project once you deploy it -->
-
-### 🌿 [AgroScan AI](https://github.com/Nareshrathod360/AgroScan-AI)
-A full-stack **crop disease detection** web app that helps farmers diagnose leaf diseases in real time. It supports camera capture and upload, batch scanning, diagnostic history, a stats dashboard, and downloadable PDF reports with treatment plans.
-
-`React` `Vite` `Tailwind CSS` `FastAPI` `SQLite` `SQLAlchemy` `Plant.id API`
-
----
 
 ### 🎯 [PlacementTracker (PlacePrep)](https://github.com/Nareshrathod360/PlacementTracker)
 A full-stack **placement preparation tracker** with problem management, notes, daily streaks, analytics, and a progress dashboard. It uses a layered Java architecture with Servlets, DAOs, and password hashing.
@@ -166,15 +157,6 @@ A **quantum-assisted university exam scheduler** built with Qiskit QAOA and benc
 
 ---
 
-<!-- ========== 9. CURRENT LEARNING ========== -->
-## 📚 Currently Learning
-
-<!-- EDIT: update as your focus changes -->
-- ⚛️ Quantum computing and optimization (Qiskit, QAOA)
-- 📊 Big Data computing
-- 🖥️ GPU computing and AI
-- 🍃 MongoDB and building REST APIs with FastAPI
-
 ## 🤝 Open to Collaborate On
 
 - 🌍 Open-source projects
@@ -183,7 +165,7 @@ A **quantum-assisted university exam scheduler** built with Qiskit QAOA and benc
 
 ---
 
-<!-- ========== 10. CONNECT WITH ME ========== -->
+<!-- ========== 9. CONNECT WITH ME ========== -->
 ## 📫 Connect With Me
 
 <!-- EDIT: add Email, Portfolio, Resume, or Twitter/X badges here when you're ready -->
